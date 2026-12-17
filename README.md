@@ -1,6 +1,6 @@
-# AI Fashion Try-On (`AI-38`)
+# AI Fashion Try-On
 
-> **Thử trang phục trên ảnh cá nhân.** — Dành cho **Người mua sắm** | Phân nhóm: **Dễ lan truyền** | Danh mục: `Trending, Design, E-commerce, Lifestyle`
+> **Thử trang phục trên ảnh cá nhân.** - Dành cho **Người mua sắm** | Phân nhóm: **Dễ lan truyền** | Danh mục: `Trending, Design, E-commerce, Lifestyle`
 
 Thử trang phục trên ảnh cá nhân.
 
@@ -16,12 +16,16 @@ Thử trang phục trên ảnh cá nhân.
 
 ## Quy trình thực hiện (Workflow)
 
-1. Khai thác ngữ cảnh & thực thi theo chuẩn `AI Fashion Try-On`.
+1. Phân tích vóc dáng & Tông da (Body-Type & Skin-Tone Fit)
+2. Mô phỏng nếp vải & Vật lý trang phục (Garment Draping & Fabric Physics)
+3. Gợi ý phối đồ Capsule (Mix-and-Match Suggestions)
+4. Tư vấn chọn Size TMĐT Việt Nam (VN E-Commerce Size Advisory)
+5. Xử lý lỗi thường gặp (Troubleshooting)
 
 ## Tài liệu bên trong
 
-- [skills/ai-fashion-try-on/SKILL.md](./skills/ai-fashion-try-on/SKILL.md) — Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-fashion-try-on/references/templates.md](./skills/ai-fashion-try-on/references/templates.md) — Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-fashion-try-on/SKILL.md](./skills/ai-fashion-try-on/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
+- [skills/ai-fashion-try-on/references/templates.md](./skills/ai-fashion-try-on/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
 
 ---
 
@@ -43,5 +47,5 @@ Chép thư mục `skills/ai-fashion-try-on/` vào thư mục skills tương ứn
 
 ## Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** — Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
+Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
 Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).

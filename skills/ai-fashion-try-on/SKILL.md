@@ -35,7 +35,7 @@ Kỹ năng hỗ trợ người mua sắm thử trang phục ảo trên ảnh cá
 | Ảnh cá nhân / Chỉ số cơ thể | Có | Yêu cầu ảnh toàn thân hoặc 3/4, đứng thẳng | Cần giữ nguyên tỷ lệ cơ thể thật, không "bóp eo" ảo gây sai lệch khi mua |
 | Ảnh/Mô tả trang phục muốn thử | Có | Mô tả phom dáng, chất liệu, màu sắc | Xác định độ rủ, độ dày và độ co giãn của vải |
 | Dịp sử dụng (Occasion) | Không | **Đi làm / Đi chơi cuối tuần (Smart Casual)** | Công sở, dự tiệc cưới, du lịch biển, dạo phố |
-| Chiều cao & Cân nặng | Không | Hỏi nhẹ nếu cần tư vấn size chính xác | Quy chiếu bảng size phổ biến tại VN (45–55kg, 1m55–1m70...) |
+| Chiều cao & Cân nặng | Không | Hỏi nhẹ nếu cần tư vấn size chính xác | Quy chiếu bảng size phổ biến tại VN (45-55kg, 1m55-1m70...) |
 | Phong cách phối (Vibe) | Không | **Thanh lịch tối giản (Clean & Effortless)** | Tối giản, Hàn Quốc, Năng động (Streetwear), Công sở hiện đại |
 
 **Nguyên tắc hỏi ngắn:** Nếu người dùng gửi ảnh + món đồ mà chưa báo chiều cao/cân nặng, vẫn thực hiện ngay bước phân tích dáng, viết prompt thử đồ và gợi ý phối đồ; chỉ hỏi thêm số đo ở cuối nếu cần chốt size mua hàng.
@@ -43,7 +43,7 @@ Kỹ năng hỗ trợ người mua sắm thử trang phục ảo trên ảnh cá
 ## Quy trình thực hiện chuẩn (Step-by-Step Workflow)
 
 ### Bước 1: Phân tích vóc dáng & Tông da (Body-Type & Skin-Tone Fit)
-- **Dáng người:** Nhận diện tỷ lệ vai–eo–hông (Quả lê, Tam giác ngược, Đồng hồ cát, Chữ nhật, Quả táo) và chiều dài chân/lưng tương đối.
+- **Dáng người:** Nhận diện tỷ lệ vai-eo-hông (Quả lê, Tam giác ngược, Đồng hồ cát, Chữ nhật, Quả táo) và chiều dài chân/lưng tương đối.
 - **Tông da (Undertone):** Quan sát sắc da dưới ánh sáng tự nhiên (Warm/Ấm, Cool/Lạnh, Neutral/Trung tính) để chấm điểm độ tôn da của màu trang phục:
   - *Da ấm / ngăm ấm:* Hợp be kem, trắng ngà, xanh olive, cam đất, nâu sô-cô-la; tránh neon chói hoặc hồng cánh sen lạnh.
   - *Da lạnh / sáng hồng:* Hợp xanh navy, xám bạc, trắng tinh, đỏ rượu vang, tím pastel.
@@ -61,11 +61,11 @@ Khi viết prompt cho công cụ Virtual Try-On / Inpainting:
 - Khớp ánh sáng và bóng đổ giữa trang phục mới với hướng sáng trên ảnh gốc.
 
 ### Bước 3: Gợi ý phối đồ Capsule (Mix-and-Match Suggestions)
-- Từ 1 món đồ chính người dùng muốn thử, đề xuất **2–3 công thức phối đồ** dễ ứng dụng (Công sở / Dạo phố / Hẹn hò) cùng gợi ý giày, túi và phụ kiện tối giản để tối ưu chi phí tủ đồ.
+- Từ 1 món đồ chính người dùng muốn thử, đề xuất **2-3 công thức phối đồ** dễ ứng dụng (Công sở / Dạo phố / Hẹn hò) cùng gợi ý giày, túi và phụ kiện tối giản để tối ưu chi phí tủ đồ.
 
 ### Bước 4: Tư vấn chọn Size TMĐT Việt Nam (VN E-Commerce Size Advisory)
-- Cảnh báo sự chênh lệch form giữa **hàng thiết kế VN** (chuẩn vóc dáng Việt), **hàng Quảng Châu/Taobao** (thường nhỏ hơn 0.5–1 size, tay/ống quần hơi ngắn) và **hàng US/UK** (thường rộng hơn 1 size).
-- Đối chiếu chiều cao–cân nặng–vòng eo/ngực thực tế để khuyên chọn size chuẩn (ưu tiên lấy theo số đo lớn nhất nếu vải không co giãn, hoặc nhắc kiểm tra chiều dài váy/quần để tránh cộc/quét đất).
+- Cảnh báo sự chênh lệch form giữa **hàng thiết kế VN** (chuẩn vóc dáng Việt), **hàng Quảng Châu/Taobao** (thường nhỏ hơn 0.5-1 size, tay/ống quần hơi ngắn) và **hàng US/UK** (thường rộng hơn 1 size).
+- Đối chiếu chiều cao-cân nặng-vòng eo/ngực thực tế để khuyên chọn size chuẩn (ưu tiên lấy theo số đo lớn nhất nếu vải không co giãn, hoặc nhắc kiểm tra chiều dài váy/quần để tránh cộc/quét đất).
 
 ### Xử lý lỗi thường gặp (Troubleshooting)
 | Lỗi thường gặp | Nguyên nhân | Cách khắc phục nhanh |
@@ -79,8 +79,8 @@ Khi viết prompt cho công cụ Virtual Try-On / Inpainting:
 
 1. **Đánh giá độ hợp dáng & Tông da:** Điểm mạnh/lưu ý khi món đồ này lên dáng người dùng.
 2. **Prompt Virtual Try-On:** Prompt chi tiết mô tả trang phục, chất liệu vải và ánh sáng khớp ảnh gốc.
-3. **2–3 Công thức phối đồ Capsule:** Kèm gợi ý giày/túi để mặc được nhiều hoàn cảnh.
-4. **Tư vấn chọn Size & Lưu ý mua hàng online:** Gợi ý size theo form VN/Quảng Châu và 2–3 câu hỏi cần nhắn hỏi shop trước khi chốt đơn.
+3. **2-3 Công thức phối đồ Capsule:** Kèm gợi ý giày/túi để mặc được nhiều hoàn cảnh.
+4. **Tư vấn chọn Size & Lưu ý mua hàng online:** Gợi ý size theo form VN/Quảng Châu và 2-3 câu hỏi cần nhắn hỏi shop trước khi chốt đơn.
 
 ## Tiêu chuẩn chất lượng & Kiểm chứng (Validation Checklist)
 
@@ -93,9 +93,9 @@ Khi viết prompt cho công cụ Virtual Try-On / Inpainting:
 - **Ảnh đầu vào tốt nhất:** Ảnh đứng thẳng, ánh sáng đều, không khoanh tay che phần thân áo/eo để AI ghép nếp vải chính xác.
 - **Tỷ lệ khung hình:** Luôn dùng `3:4` hoặc `9:16` cho trang phục toàn thân để giữ đúng tỷ lệ chiều cao thật.
 - **Kiểm tra trước khi chốt đơn:** Đối chiếu bảng số đo `cm` (vai, ngực, eo, dài váy) thay vì chọn cảm tính theo chữ `S/M/L`.
-- **Chính sách đổi trả:** Ưu tiên shop hỗ trợ đổi size trong 3–7 ngày hoặc kiểm tra kỹ đánh giá ảnh thật từ người mua có cùng chiều cao/cân nặng.
-- **Sai lệch màu sắc màn hình:** Màu vải trên ảnh studio của shop thường sáng hơn thực tế 10–15% do đèn flash; nên xem thêm ảnh chụp cam thường trong phần đánh giá.
+- **Chính sách đổi trả:** Ưu tiên shop hỗ trợ đổi size trong 3-7 ngày hoặc kiểm tra kỹ đánh giá ảnh thật từ người mua có cùng chiều cao/cân nặng.
+- **Sai lệch màu sắc màn hình:** Màu vải trên ảnh studio của shop thường sáng hơn thực tế 10-15% do đèn flash; nên xem thêm ảnh chụp cam thường trong phần đánh giá.
 - **Độ xuyên thấu:** Với các chất liệu mỏng sáng màu (voan trắng, lụa kem, linen mỏng), luôn kiểm tra xem sản phẩm có lớp lót trong đi kèm hay không.
 - **Độ nhăn & Bảo quản:** Vải linen/lụa tơ tằm dễ nhăn khi ngồi lâu; cân nhắc nếu người dùng cần đồ mặc cả ngày đi làm ít cần ủi.
 - **Phối giày theo chiều cao:** Với người dưới `1m60`, ưu tiên giày mũi nhọn hoặc màu trùng tông da để kéo dài chân khi mặc váy midi/quần ống rộng.
-- **Kiểm tra độ rủ thực tế:** Không dùng ảnh mẫu Tây cao `1m75` để suy ra độ dài váy trên vóc dáng `1m55–1m62`; luôn tính lại theo thông số chiều dài váy (`cm`).
+- **Kiểm tra độ rủ thực tế:** Không dùng ảnh mẫu Tây cao `1m75` để suy ra độ dài váy trên vóc dáng `1m55-1m62`; luôn tính lại theo thông số chiều dài váy (`cm`).
