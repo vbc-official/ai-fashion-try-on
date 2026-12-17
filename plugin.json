@@ -1,6 +1,6 @@
 {
   "name": "ai-fashion-try-on",
-  "displayName": "AI Fashion Try-On - Thử trang phục trên ảnh cá nhân",
+  "displayName": "AI Fashion Try-On - Preview outfits virtually on personal photos | Thử trang phục trên ảnh cá nhân",
   "version": "1.0.0",
   "author": {
     "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-fashion-try-on",
   "homepage": "https://github.com/vbc-official/ai-fashion-try-on",
-  "description": "Thử trang phục trên ảnh cá nhân. Dành cho Người mua sắm.",
+  "description": "Preview outfits virtually on personal photos. Thử trang phục trên ảnh cá nhân. Target: Shoppers / Người mua sắm.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Người dùng gửi ảnh cá nhân và ảnh món đồ (áo, váy, quần, blazer) muốn xem khi mặc lên người sẽ trông như thế nào",

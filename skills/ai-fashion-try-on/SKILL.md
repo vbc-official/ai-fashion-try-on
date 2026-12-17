@@ -18,6 +18,8 @@ metadata:
 
 # AI Fashion Try-On
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Kỹ năng hỗ trợ người mua sắm thử trang phục ảo trên ảnh cá nhân (virtual try-on), đánh giá độ hợp dáng và tông da, xây dựng prompt giữ nguyên vóc dáng/nếp vải tự nhiên và tư vấn chọn size thực tế cho các sàn thương mại điện tử (Shopee, Lazada, TikTok Shop, thương hiệu nội địa VN).
 
 ## Khi nào kích hoạt (When to Use)
