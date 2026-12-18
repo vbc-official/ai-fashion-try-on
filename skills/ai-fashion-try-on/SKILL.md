@@ -1,19 +1,7 @@
 ---
 name: ai-fashion-try-on
-description: "Mô phỏng thử trang phục trên ảnh cá nhân, phân tích dáng người và tông da, gợi ý phối đồ capsule và tư vấn chọn size mua sắm TMĐT tại Việt Nam."
-metadata:
-  code: "AI-38"
-  title: "AI Fashion Try-On"
-  group: "Dễ lan truyền"
-  priority: null
-  score: null
-  target_users: "Người mua sắm"
-  menu_categories:
-    - "Trending"
-    - "Design"
-    - "E-commerce"
-    - "Lifestyle"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Fashion Try-On: Mô phỏng thử trang phục trên ảnh cá nhân, phân tích dáng người và tông da, gợi ý phối đồ capsule và tư vấn chọn size mua sắm TMĐT tại Việt Nam.
 ---
 
 # AI Fashion Try-On
