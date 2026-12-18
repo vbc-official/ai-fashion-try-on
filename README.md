@@ -56,6 +56,14 @@ Copy `skills/ai-fashion-try-on/` into `~/.gemini/config/skills/`, `~/.claude/ski
 - *"Người dùng phân vân món đồ có hợp dáng người (quả lê, đồng hồ cát, chữ nhật, tam giác ngược) hay tông da (warm/cool/neutral undertone) của mình không"*
 - *"Người dùng muốn phối thêm phụ kiện/giày/túi từ 1 món đồ sẵn có theo hướng capsule wardrobe (ít món nhưng mặc được nhiều dịp)"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Preview outfits virtually on personal photos
+- **Target Audience:** Shoppers
+- **Operating Manual:** See [skills/ai-fashion-try-on/SKILL.md](./skills/ai-fashion-try-on/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-fashion-try-on to preview outfits virtually on personal photos."*
+
 ---
 
 ## License / Giấy phép

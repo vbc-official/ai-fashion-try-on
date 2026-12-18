@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-fashion-try-on",
   "homepage": "https://github.com/vbc-official",
-  "description": "Preview outfits virtually on personal photos. Thử trang phục trên ảnh cá nhân. Target: Shoppers / Người mua sắm.",
+  "description": "Preview outfits virtually on personal photos | Thử trang phục trên ảnh cá nhân",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Người dùng gửi ảnh cá nhân và ảnh món đồ (áo, váy, quần, blazer) muốn xem khi mặc lên người sẽ trông như thế nào",

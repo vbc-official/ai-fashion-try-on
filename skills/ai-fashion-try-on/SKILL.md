@@ -1,7 +1,7 @@
 ---
 name: ai-fashion-try-on
 description: >-
-  Use when applying AI Fashion Try-On: Mô phỏng thử trang phục trên ảnh cá nhân, phân tích dáng người và tông da, gợi ý phối đồ capsule và tư vấn chọn size mua sắm TMĐT tại Việt Nam.
+  Use when you need to preview outfits virtually on personal photos | Kích hoạt khi cần thử trang phục trên ảnh cá nhân.
 ---
 
 # AI Fashion Try-On
